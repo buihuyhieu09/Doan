@@ -1,0 +1,9 @@
+﻿@using Doan.Models
+@model IEnumerable<Doan.Models.Menus>
+
+@foreach (var item in Model.Where(i => i.ParentID == null))
+{
+    <li class="">
+        <a class="nav-link" href="@item.Url">@item.Name</a>
+    </li>
+}

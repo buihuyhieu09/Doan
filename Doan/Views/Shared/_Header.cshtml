@@ -1,0 +1,51 @@
+﻿<div class="header group">
+    <div class="logo">
+        <a href="/">
+            <img src="@Url.Content("~/img/logo.jpg")" alt="Trang chủ Smartphone Store">
+        </a>
+    </div>
+
+    <div class="content">
+        <div class="search-header" style="position: relative; left: 162px; top: 1px;">
+            <form class="input-search" method="get" action="/">
+                <div class="autocomplete">
+                    <input id="search-box" name="search" autocomplete="off" type="text" placeholder="Nhập từ khóa tìm kiếm...">
+                    <button type="submit">
+                        <i class="fa fa-search"></i>
+                        Tìm kiếm
+                    </button>
+                </div>
+            </form>
+            <div class="tags">
+                <strong>Từ khóa: </strong>
+            </div>
+        </div>
+
+        <div class="tools-member">
+            <div class="member">
+                <a onclick="checkTaiKhoan()">
+                    <i class="fa fa-user"></i>
+                    Tài khoản
+                </a>
+                <div class="menuMember hide">
+                    <a href="/nguoidung">Trang người dùng</a>
+                    <a onclick="if(window.confirm('Xác nhận đăng xuất ?')) logOut();">Đăng xuất</a>
+                </div>
+            </div>
+
+            <div class="cart">
+                <a href="/giohang">
+                    <i class="fa fa-shopping-cart"></i>
+                    <span>Giỏ hàng</span>
+                    <span class="cart-number"></span>
+                </a>
+            </div>
+            <div class="check-order">
+                <a href="#">
+                    <i class="fa fa-truck"></i>
+                    <span>Đơn hàng</span>
+                </a>
+            </div> 
+        </div>
+    </div>
+</div>
